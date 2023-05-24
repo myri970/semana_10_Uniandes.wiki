@@ -1,3 +1,3 @@
 # Imagen del modelo conceptual
 
-![](https://app.genmymodel.com/editor/edit/_1WEKEPnKEe2JlLbgf0QSMg#)
+![modeloSeriesTv](https://github.com/myri970/semana_10_Uniandes/assets/90011866/733801e4-64ed-47f0-a477-15f059230605)
