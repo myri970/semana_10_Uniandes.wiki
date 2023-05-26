@@ -4,4 +4,6 @@
 
 # Explicación del modelo conceptual.
 
-* * ## Persona a serie: Coloqué una agregación, 
+* * Persona a serie: Coloqué una agregación, para mi, la serie necesita de la persona, con una relación de muchos a muchos
+* * Episodios a Serie: Relación por composición, sin episodios la serie no existe, por eso es de 1 a muchos.
+* * Planes a Plataforma, los planes siempre deben existir así sean gratuitos para una plataforma, por eso coloqué una composición
